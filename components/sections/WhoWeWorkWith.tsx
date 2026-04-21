@@ -11,7 +11,7 @@ export default function WhoWeWorkWith() {
       <div className="max-w-7xl mx-auto">
         <AnimatedSection className="text-center mb-16">
           <p className="font-mono text-blue-brand text-xs tracking-widest uppercase mb-4">
-            Who We Serve
+            {t('eyebrow')}
           </p>
           <h2 className="font-display text-4xl md:text-5xl font-extrabold text-navy">
             {t('title')}

@@ -9,7 +9,7 @@ export default function CollaborationCTA() {
     <section className="bg-blue-accent py-24 px-6">
       <AnimatedSection className="max-w-3xl mx-auto text-center">
         <p className="font-mono text-blue-brand text-xs tracking-widest uppercase mb-4">
-          Collaboration
+          {t('eyebrow')}
         </p>
         <h2 className="font-display text-4xl md:text-5xl font-extrabold text-navy mb-6">
           {t('title')}

@@ -40,6 +40,7 @@
     }
   },
   "who": {
+    "eyebrow": "Kimlərlə Çalışırıq",
     "title": "Kimlərlə Çalışırıq",
     "organizations": {
       "title": "Təşkilatlar",
@@ -58,6 +59,7 @@
     ]
   },
   "collaboration": {
+    "eyebrow": "Əməkdaşlıq",
     "title": "Əməkdaşlığa Açıqıq",
     "description": "İdmanda davamlı böyümə vizyonunu paylaşan federasiyaları, klubları, məşqçiləri, atletləri, menecerləri və ekosistem qurucularını dəvət edirik.",
     "cta": "İdmanın Gələcəyini Birlikdə Formalaşdıraq"

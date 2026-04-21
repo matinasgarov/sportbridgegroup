@@ -40,6 +40,7 @@
     }
   },
   "who": {
+    "eyebrow": "Who We Serve",
     "title": "Who We Work With",
     "organizations": {
       "title": "Organizations",
@@ -58,6 +59,7 @@
     ]
   },
   "collaboration": {
+    "eyebrow": "Collaboration",
     "title": "Open for Collaboration",
     "description": "We welcome federations, clubs, coaches, athletes, executives, and ecosystem builders who share a vision for sustainable growth in sport.",
     "cta": "Let's Shape the Future of Sport Together"
