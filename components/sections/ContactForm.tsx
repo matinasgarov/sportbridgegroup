@@ -24,7 +24,13 @@ export default function ContactForm() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(form),
       });
-      setStatus(res.ok ? 'success' : 'error');
+      if (res.ok) {
+        setForm({ name: '', email: '', org: '', message: '' });
+        setStatus('success');
+        setTimeout(() => setStatus('idle'), 5000);
+      } else {
+        setStatus('error');
+      }
     } catch {
       setStatus('error');
     }
@@ -74,14 +80,22 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === 'loading'}
+        aria-busy={status === 'loading'}
         className="w-full bg-blue-brand hover:bg-blue-bright disabled:opacity-60 text-white font-semibold py-4 rounded-lg transition-all duration-200 hover:scale-[1.01] disabled:scale-100"
       >
-        {status === 'loading' ? '...' : t('submit')}
+        {status === 'loading' ? t('sending') : t('submit')}
       </button>
+
+      {/* Always in DOM so screen readers register the live region */}
+      <div aria-live="polite" aria-atomic="true" className="sr-only">
+        {status === 'success' && t('success')}
+        {status === 'error' && t('error')}
+      </div>
 
       <AnimatePresence>
         {status === 'success' && (
           <motion.p
+            key="success"
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0 }}
@@ -92,6 +106,7 @@ export default function ContactForm() {
         )}
         {status === 'error' && (
           <motion.p
+            key="error"
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0 }}

@@ -95,6 +95,7 @@
       "org": "Təşkilat / Vəzifə (ixtiyari)",
       "message": "Mesaj",
       "submit": "Mesaj Göndər",
+      "sending": "Göndərilir…",
       "success": "Mesaj göndərildi! Tezliklə sizinlə əlaqə saxlayacağıq.",
       "error": "Bir xəta baş verdi. Zəhmət olmasa yenidən cəhd edin."
     }

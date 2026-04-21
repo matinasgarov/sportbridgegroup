@@ -13,16 +13,24 @@ export default function ContactPage() {
       {/* Info strip */}
       <div className="bg-navy px-6 py-4">
         <div className="max-w-4xl mx-auto flex flex-wrap gap-8 text-sm text-gray-steel">
-          <span>📍 {t('address')}</span>
+          <span><span aria-hidden="true">📍</span> {t('address')}</span>
           <a
             href="https://linkedin.com/company/sportbridgegroup"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="SportBridge Group on LinkedIn"
             className="hover:text-white transition-colors"
           >
-            🔗 LinkedIn
+            <span aria-hidden="true">🔗</span> LinkedIn
           </a>
-          <span>🌐 sportbridgegroup.com</span>
+          <a
+            href="https://sportbridgegroup.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-white transition-colors"
+          >
+            <span aria-hidden="true">🌐</span> sportbridgegroup.com
+          </a>
         </div>
       </div>
 
