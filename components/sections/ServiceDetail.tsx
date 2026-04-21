@@ -8,10 +8,11 @@ interface ServiceDetailProps {
   doTitle: string;
   doItems: string[];
   cta: string;
+  ctaHref?: string;
 }
 
 export default function ServiceDetail({
-  tagline, forTitle, forItems, doTitle, doItems, cta,
+  tagline, forTitle, forItems, doTitle, doItems, cta, ctaHref = '/contact',
 }: ServiceDetailProps) {
   return (
     <>
@@ -58,7 +59,7 @@ export default function ServiceDetail({
       <section className="bg-navy py-20 px-6">
         <AnimatedSection className="max-w-xl mx-auto text-center">
           <Link
-            href="/contact"
+            href={ctaHref}
             className="inline-block bg-blue-brand hover:bg-blue-bright text-white font-semibold px-10 py-5 rounded-lg text-lg transition-all duration-200 hover:scale-[1.02]"
           >
             {cta} →

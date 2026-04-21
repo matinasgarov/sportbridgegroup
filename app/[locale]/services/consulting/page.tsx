@@ -4,6 +4,7 @@ import ServiceDetail from '@/components/sections/ServiceDetail';
 
 export default function ConsultingPage() {
   const t = useTranslations('consulting_page');
+  const ts = useTranslations('services');
   const rawFor = t.raw('for_items');
   const rawDo = t.raw('do_items');
   const forItems = Array.isArray(rawFor) ? (rawFor as string[]) : [];
@@ -12,7 +13,7 @@ export default function ConsultingPage() {
     <>
       <PageHero title={t('hero_title')} subtitle={t('hero_subtitle')} />
       <ServiceDetail
-        tagline={t('hero_subtitle')}
+        tagline={ts('consulting.tagline')}
         forTitle={t('for_title')}
         forItems={forItems}
         doTitle={t('do_title')}

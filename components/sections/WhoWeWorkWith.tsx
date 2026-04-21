@@ -3,8 +3,10 @@ import AnimatedSection from '@/components/ui/AnimatedSection';
 
 export default function WhoWeWorkWith() {
   const t = useTranslations('who');
-  const orgItems = t.raw('organizations.items') as string[];
-  const indItems = t.raw('individuals.items') as string[];
+  const rawOrg = t.raw('organizations.items');
+  const rawInd = t.raw('individuals.items');
+  const orgItems = Array.isArray(rawOrg) ? (rawOrg as string[]) : [];
+  const indItems = Array.isArray(rawInd) ? (rawInd as string[]) : [];
 
   return (
     <section className="bg-white py-24 px-6">
