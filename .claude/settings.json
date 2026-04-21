@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Matin Asgarov/.claude/plugins/cache/claude-plugins-official/superpowers/5.0.7/skills/brainstorming/**)",
+      "Read(//c/Users/Matin Asgarov/.claude/plugins/cache/claude-plugins-official/superpowers/5.0.7/**)",
+      "Read(//c/Users/Matin Asgarov/.claude/plugins/cache/claude-plugins-official/superpowers/**)",
+      "Bash(bash \"C:/Users/Matin Asgarov/.claude/plugins/cache/claude-plugins-official/superpowers/5.0.7/skills/brainstorming/scripts/start-server.sh\" --project-dir \"C:/Users/Matin Asgarov/Desktop/Projects/sportbridgegroup\")",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir=false --import-alias=\"@/*\" --yes)",
+      "Bash(npx create-next-app@latest --help)",
+      "Read(//c/Users/Matin Asgarov/Desktop/Projects/**)",
+      "Bash(npx create-next-app@latest sportbridgegroup-temp --typescript --tailwind --eslint --app --src-dir=false --import-alias=\"@/*\" --yes --disable-git)"
+    ]
+  }
+}
