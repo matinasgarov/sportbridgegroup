@@ -82,14 +82,14 @@ export default function Navbar() {
             >
               <span
                 className={`px-3 py-1.5 transition-colors duration-200 ${
-                  locale === 'en' ? 'bg-blue-brand text-white' : linkClass
+                  locale === 'en' ? 'bg-blue-brand text-white' : scrolled ? 'text-gray-mid' : 'text-white/80'
                 }`}
               >
                 EN
               </span>
               <span
                 className={`px-3 py-1.5 transition-colors duration-200 ${
-                  locale === 'az' ? 'bg-blue-brand text-white' : linkClass
+                  locale === 'az' ? 'bg-blue-brand text-white' : scrolled ? 'text-gray-mid' : 'text-white/80'
                 }`}
               >
                 AZ
@@ -117,7 +117,7 @@ export default function Navbar() {
             ✕
           </button>
           {([
-            { href: '/', label: 'Home' },
+            { href: '/', label: t('home') },
             { href: '/about', label: t('about') },
             { href: '/services', label: t('services') },
             { href: '/contact', label: t('contact') },
