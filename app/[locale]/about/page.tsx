@@ -5,7 +5,10 @@ import AnimatedSection from '@/components/ui/AnimatedSection';
 export default function AboutPage() {
   const t = useTranslations('about');
   const tm = useTranslations('mission');
-  const values = t.raw('values') as Array<{ title: string; description: string }>;
+  const rawValues = t.raw('values');
+  const values = Array.isArray(rawValues)
+    ? (rawValues as Array<{ title: string; description: string }>)
+    : [];
 
   return (
     <>
