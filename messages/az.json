@@ -1,0 +1,130 @@
+{
+  "nav": {
+    "about": "Haqqımızda",
+    "services": "Xidmətlər",
+    "contact": "Əlaqə",
+    "consulting": "Strateji Konsaltinq",
+    "search": "Peşəkar Axtarış",
+    "career": "Karyera İnkişafı"
+  },
+  "hero": {
+    "headline": "İdman Sahəsindəki İstedadla Təşkilatlar Arasında Körpülər Qururuq.",
+    "subheadline": "Atletlər, məşqçilər və menecerləri dünya üzrə idman təşkilatları ilə birləşdirən beynəlxalq idman işə götürmə və məsləhət şirkəti.",
+    "cta_services": "Xidmətlərimiz",
+    "cta_connect": "Əlaqə Saxlayın"
+  },
+  "mission": {
+    "quote": "Qlobal idman bazarlarında təşkilatlarla istedadlar arasında uzunmüddətli körpülər qurmaq.",
+    "caption": "2026-cı ildə əsası qoyulub · Bakı, Azərbaycan · Qlobal əhatə"
+  },
+  "services": {
+    "title": "Xidmətlərimiz",
+    "consulting": {
+      "title": "İdman Strateji Konsaltinqi",
+      "description": "İdman təşkilatlarına strategiya, idarəetmə, beynəlmiləlləşmə və təşkilati inkişaf sahəsində məsləhət veririk.",
+      "tagline": "Qlobal idman bazarları sürətlə inkişaf edir — düşünülmüş adaptasiya edən təşkilatlar növbəti mərhələdə lider olacaq.",
+      "learn_more": "Ətraflı"
+    },
+    "search": {
+      "title": "İdman Peşəkarlarının Axtarışı",
+      "description": "Atletlər, məşqçilər və menecerləri həm performans hədəflərinə, həm də uzunmüddətli vizyona uyğun vəzifələrə yerləşdiririk.",
+      "tagline": "Doğru insanlar idmanın gələcəyini formalaşdırır.",
+      "learn_more": "Ətraflı"
+    },
+    "career": {
+      "title": "Karyera İnkişafı",
+      "description": "İdman peşəkarlarına karyera planlaması, beynəlxalq mobillik və liderlik inkişafı ilə dəstək veririk.",
+      "tagline": "İdman karyerası bir səyahətdir — yalnız bir müqavilə deyil.",
+      "learn_more": "Ətraflı"
+    }
+  },
+  "who": {
+    "title": "Kimlərlə Çalışırıq",
+    "organizations": {
+      "title": "Təşkilatlar",
+      "items": ["Federasiyalar və liqalar", "Klublar və akademiyalar", "Qurumlar və agentliklər", "Ekosistem qurucuları"]
+    },
+    "individuals": {
+      "title": "Fərdlər",
+      "items": ["Atletlər", "Məşqçilər", "İdman menecerləri", "Agentlər və kəşfiyyatçılar"]
+    }
+  },
+  "manifesto": {
+    "lines": [
+      "İdman karyerası da rəqabət qədər strategiya tələb edir.",
+      "Doğru insanlar idmanın gələcəyini formalaşdırır.",
+      "İdman karyerası bir səyahətdir — yalnız bir müqavilə deyil."
+    ]
+  },
+  "collaboration": {
+    "title": "Əməkdaşlığa Açıqıq",
+    "description": "İdmanda davamlı böyümə vizyonunu paylaşan federasiyaları, klubları, məşqçiləri, atletləri, menecerləri və ekosistem qurucularını dəvət edirik.",
+    "cta": "İdmanın Gələcəyini Birlikdə Formalaşdıraq"
+  },
+  "footer": {
+    "tagline": "SportBridge Group © 2026 · Bütün hüquqlar qorunur",
+    "address": "Əsəf Zeynallı 16, 17, Bakı, AZ1000, Azərbaycan",
+    "linkedin": "LinkedIn"
+  },
+  "about": {
+    "hero_title": "Haqqımızda",
+    "hero_subtitle": "Təşkilatlarla istedadlar arasında uzunmüddətli körpülər qururuq.",
+    "story_title": "Hekayəmiz",
+    "story_body": "SportBridge Group 2026-cı ildə aydın bir missiya ilə yaradılıb: qlobal idman bazarlarında doğru insanları doğru təşkilatlarla birləşdirmək. Bakı, Azərbaycanda yerləşərək beynəlxalq miqyasda fəaliyyət göstəririk.",
+    "mission_title": "Missiyamız",
+    "values_title": "Dəyərlərimiz",
+    "values": [
+      { "title": "Uzunmüddətli düşüncə", "description": "Sürətli yerləşdirmə deyil, davamlı uyğunluğu üstün tuturuq." },
+      { "title": "Qlobal əhatə", "description": "Sərhədlər, mədəniyyətlər və idman növləri üzrə fəaliyyət göstəririk." },
+      { "title": "İnsan öncelikli", "description": "Karyeralar və təşkilatlar insanlar tərəfindən formalaşdırılır." },
+      { "title": "Əməkdaşlıq", "description": "Ən yaxşı strategiyalar ekosistemle birlikdə qurulur." }
+    ],
+    "team_title": "Komandamız",
+    "team_placeholder": "Komanda bioqrafiyaları tezliklə əlavə ediləcək."
+  },
+  "contact": {
+    "hero_title": "Əlaqə Saxlayın",
+    "hero_subtitle": "Təşkilatınız və ya karyera hədəfləriniz barədə bizə məlumat verin.",
+    "address": "Əsəf Zeynallı 16, 17, Bakı, AZ1000, Azərbaycan",
+    "form": {
+      "name": "Ad",
+      "email": "E-poçt",
+      "org": "Təşkilat / Vəzifə (ixtiyari)",
+      "message": "Mesaj",
+      "submit": "Mesaj Göndər",
+      "success": "Mesaj göndərildi! Tezliklə sizinlə əlaqə saxlayacağıq.",
+      "error": "Bir xəta baş verdi. Zəhmət olmasa yenidən cəhd edin."
+    }
+  },
+  "services_overview": {
+    "hero_title": "Xidmətlərimiz",
+    "hero_subtitle": "İdmanda davamlı uğur üçün üç inteqrasiya olunmuş xidmət istiqaməti."
+  },
+  "consulting_page": {
+    "hero_title": "İdman Strateji Konsaltinqi",
+    "hero_subtitle": "Qlobal idman bazarları sürətlə inkişaf edir — düşünülmüş adaptasiya edən təşkilatlar növbəti mərhələdə lider olacaq.",
+    "for_title": "Kimin Üçün",
+    "for_items": ["Federasiyalar və liqalar", "Futbol və idman klubları", "Akademiyalar", "Dövlət qurumları", "İnkişaf agentlikləri"],
+    "do_title": "Nə Edirik",
+    "do_items": ["Strateji planlaşdırma və idarəetmə", "Beynəlxalq böyümə və tərəfdaşlıqlar", "Təşkilati və liderlik inkişafı"],
+    "cta": "Bizimlə Çalışın"
+  },
+  "search_page": {
+    "hero_title": "İdman Peşəkarlarının Axtarışı",
+    "hero_subtitle": "Doğru insanlar idmanın gələcəyini formalaşdırır.",
+    "for_title": "Kimi Birləşdiririk",
+    "for_items": ["Atletlər ↔ Klublar və Akademiyalar", "Məşqçilər ↔ Komandalar və Federasiyalar", "Menecerlər ↔ Dünya üzrə İdman Təşkilatları"],
+    "do_title": "Yanaşmamız",
+    "do_items": ["Sənədlərin kənarında dərin qiymətləndirmə", "Uzunmüddətli uyğunluq", "Ortaq vizyon və davamlı uğur"],
+    "cta": "Bizimlə Çalışın"
+  },
+  "career_page": {
+    "hero_title": "İdman Peşəkarlarının Karyera İnkişafı",
+    "hero_subtitle": "İdman karyerası bir səyahətdir — yalnız bir müqavilə deyil.",
+    "for_title": "Kimin Üçün",
+    "for_items": ["Beynəlxalq köçü araşdıran atletlər", "Yeni fürsətlər axtaran məşqçilər", "Karyera keçidindəki idman menecerləri"],
+    "do_title": "Nə Edirik",
+    "do_items": ["Karyera planlaması və beynəlxalq mobillik", "Şəxsi mövqeləndirmə və liderlik inkişafı", "Uzunmüddətli karyera davamlılığı"],
+    "cta": "Bizimlə Çalışın"
+  }
+}

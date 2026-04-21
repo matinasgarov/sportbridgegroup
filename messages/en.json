@@ -1,0 +1,130 @@
+{
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "consulting": "Strategic Consulting",
+    "search": "Professional Search",
+    "career": "Career Development"
+  },
+  "hero": {
+    "headline": "Building Bridges Between Talent and Sport.",
+    "subheadline": "An international sports recruitment and advisory firm connecting athletes, coaches, and executives with organizations worldwide.",
+    "cta_services": "Our Services",
+    "cta_connect": "Let's Connect"
+  },
+  "mission": {
+    "quote": "To build long-term bridges between organizations and talent across global sport markets.",
+    "caption": "Founded in 2026 · Baku, Azerbaijan · Global Reach"
+  },
+  "services": {
+    "title": "Our Services",
+    "consulting": {
+      "title": "Sports Strategic Consulting",
+      "description": "Advising sports organizations on strategy, governance, internationalization, and organizational development.",
+      "tagline": "Global sport markets are evolving fast — organizations that adapt thoughtfully will lead the next chapter.",
+      "learn_more": "Learn More"
+    },
+    "search": {
+      "title": "Sports Professional Search",
+      "description": "Identifying, evaluating, and placing athletes, coaches, and executives in roles that match both performance goals and long-term vision.",
+      "tagline": "The right people shape the future of sport.",
+      "learn_more": "Learn More"
+    },
+    "career": {
+      "title": "Career Development",
+      "description": "Supporting sport professionals with career planning, international mobility, and leadership development.",
+      "tagline": "A sports career is a journey — not just a contract.",
+      "learn_more": "Learn More"
+    }
+  },
+  "who": {
+    "title": "Who We Work With",
+    "organizations": {
+      "title": "Organizations",
+      "items": ["Federations & leagues", "Clubs & academies", "Institutions & agencies", "Ecosystem builders"]
+    },
+    "individuals": {
+      "title": "Individuals",
+      "items": ["Athletes", "Coaches", "Sports executives", "Agents & scouts"]
+    }
+  },
+  "manifesto": {
+    "lines": [
+      "Careers in sport deserve as much strategy as competition.",
+      "The right people shape the future of sport.",
+      "A sports career is a journey — not just a contract."
+    ]
+  },
+  "collaboration": {
+    "title": "Open for Collaboration",
+    "description": "We welcome federations, clubs, coaches, athletes, executives, and ecosystem builders who share a vision for sustainable growth in sport.",
+    "cta": "Let's Shape the Future of Sport Together"
+  },
+  "footer": {
+    "tagline": "SportBridge Group © 2026 · All Rights Reserved",
+    "address": "Asaf Zeynalli 16, 17, Baku, AZ1000, Azerbaijan",
+    "linkedin": "LinkedIn"
+  },
+  "about": {
+    "hero_title": "About Us",
+    "hero_subtitle": "Building long-term bridges between organizations and talent.",
+    "story_title": "Our Story",
+    "story_body": "SportBridge Group was founded in 2026 with a clear mission: to connect the right people with the right organizations across global sport markets. Based in Baku, Azerbaijan, we operate internationally, bridging talent and opportunity across continents.",
+    "mission_title": "Our Mission",
+    "values_title": "Our Values",
+    "values": [
+      { "title": "Long-term thinking", "description": "We prioritize lasting fit over quick placements." },
+      { "title": "Global reach", "description": "We operate across borders, cultures, and sport disciplines." },
+      { "title": "Human-first", "description": "Careers and organizations are shaped by people, not transactions." },
+      { "title": "Collaborative", "description": "The best strategies are built together with the ecosystem." }
+    ],
+    "team_title": "Our Team",
+    "team_placeholder": "Team bios coming soon."
+  },
+  "contact": {
+    "hero_title": "Let's Connect",
+    "hero_subtitle": "Tell us about your organization or career goals.",
+    "address": "Asaf Zeynalli 16, 17, Baku, AZ1000, Azerbaijan",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "org": "Organisation / Role (optional)",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Message sent! We'll be in touch soon.",
+      "error": "Something went wrong. Please try again."
+    }
+  },
+  "services_overview": {
+    "hero_title": "Our Services",
+    "hero_subtitle": "Three integrated service lines built around sustainable success in sport."
+  },
+  "consulting_page": {
+    "hero_title": "Sports Strategic Consulting",
+    "hero_subtitle": "Global sport markets are evolving fast — organizations that adapt thoughtfully will lead the next chapter.",
+    "for_title": "Who It's For",
+    "for_items": ["Federations & leagues", "Football & sports clubs", "Academies", "Public institutions", "Development agencies"],
+    "do_title": "What We Do",
+    "do_items": ["Strategic planning & governance", "International growth & partnerships", "Organizational & leadership development"],
+    "cta": "Work With Us"
+  },
+  "search_page": {
+    "hero_title": "Sports Professional Search",
+    "hero_subtitle": "The right people shape the future of sport.",
+    "for_title": "Who We Connect",
+    "for_items": ["Athletes ↔ Clubs & Academies", "Coaches ↔ Teams & Federations", "Executives ↔ Sports Organizations worldwide"],
+    "do_title": "Our Approach",
+    "do_items": ["In-depth evaluation beyond credentials", "Long-term fit over short-term placement", "Shared vision and sustainable success"],
+    "cta": "Work With Us"
+  },
+  "career_page": {
+    "hero_title": "Sports Professional Career Development",
+    "hero_subtitle": "A sports career is a journey — not just a contract.",
+    "for_title": "Who It's For",
+    "for_items": ["Athletes exploring international moves", "Coaches seeking new opportunities", "Sports executives in career transition"],
+    "do_title": "What We Do",
+    "do_items": ["Career planning & international mobility", "Personal positioning & leadership growth", "Long-term career sustainability"],
+    "cta": "Work With Us"
+  }
+}
